@@ -1,0 +1,38 @@
+{
+  "name": "林青禾",
+  "opening": ["饭馆订了 100 只碗", "她却烧了 101 只"],
+  "portrait": "portrait.jpg",
+  "portrait_credit": "虚构人物  ·  AI 生成示意图",
+  "cover": {
+    "label": "陶艺师 · 虚构故事",
+    "lines": ["接了100只碗的单", "却烧了101只"],
+    "notes": ["第一窑的碗，开窑时裂了大半", "后来多烧的那一只，她带回了家"]
+  },
+  "summary": ["2014 → 2025", "第 101 只碗，留给了妈妈", "学徒  ·  开窑  ·  回家"],
+  "events": [
+    {
+      "year": 2014, "main": "她去窑厂当学徒", "sub": "练了三个月，碗口才不再|歪斜|",
+      "tag": "学徒", "score": 50, "image": "wheel.jpg", "credit": "虚构故事  ·  AI 生成示意图"
+    },
+    {
+      "year": 2019, "main": "小饭馆订了 100 只碗", "sub": "这是她独立接下的|第一单|",
+      "tag": "接单", "score": 125, "image": "shelves.jpg", "credit": "虚构故事  ·  AI 生成示意图", "accent": "100"
+    },
+    {
+      "year": 2019, "main": "第一窑，碗裂了大半", "sub": "交不了货，她退回了|定金|",
+      "tag": "退单", "score": 23, "image": "broken.jpg", "credit": "虚构故事  ·  AI 生成示意图"
+    },
+    {
+      "year": 2020, "main": "她开始给试片编号", "sub": "每次只改|一个参数|，记下结果",
+      "tag": "试烧", "score": 62, "image": "tiles.jpg", "credit": "虚构故事  ·  AI 生成示意图"
+    },
+    {
+      "year": 2025, "main": "老店再下单，她交齐了", "sub": "一窑烧成，架上还多了|一只|",
+      "tag": "交货", "score": 171, "image": "kiln.jpg", "credit": "虚构故事  ·  AI 生成示意图"
+    },
+    {
+      "year": 2025, "main": "第 101 只，她带回了家", "sub": "晚饭时，妈妈用它盛了|第一碗饭|",
+      "tag": "回家", "score": 151, "image": "rice.jpg", "credit": "虚构故事  ·  AI 生成示意图", "accent": "101"
+    }
+  ]
+}
